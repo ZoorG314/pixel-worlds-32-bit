@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "background": {
+    "path": "media/tokyo.png",
+    "videoPath": "media/tokyo.mp4",
+    "opacity": 0.94,
+    "size": "cover",
+    "position": "center"
+  },
+  "tokens": {
+    "--background": "#131020",
+    "--foreground": "#e7e7fd",
+    "--editor-surface": "#151427",
+    "--card": "#1a1a30",
+    "--popover": "#1c1c34",
+    "--primary": "#ff86c5",
+    "--primary-foreground": "#141227",
+    "--secondary": "#2b2b4b",
+    "--muted": "#22223c",
+    "--muted-foreground": "#abb1d2",
+    "--accent": "#483a62",
+    "--accent-foreground": "#f0edfd",
+    "--border": "#4a3e62",
+    "--ring": "#6be9fa",
+    "--sidebar": "#161529",
+    "--sidebar-primary": "#ff86c5",
+    "--sidebar-accent": "#43365c",
+    "--sidebar-border": "#2c2e4b"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "background": {
+    "path": "media/aquarium.png",
+    "videoPath": "media/aquarium.mp4",
+    "opacity": 0.87,
+    "size": "cover",
+    "position": "center"
+  },
+  "tokens": {
+    "--background": "#0d1321",
+    "--foreground": "#e1eafd",
+    "--editor-surface": "#101727",
+    "--card": "#151d30",
+    "--popover": "#171f34",
+    "--primary": "#7dcccb",
+    "--primary-foreground": "#0e1527",
+    "--secondary": "#252e4c",
+    "--muted": "#1c253c",
+    "--muted-foreground": "#a5b4d3",
+    "--accent": "#354562",
+    "--accent-foreground": "#eaf0fd",
+    "--border": "#364863",
+    "--ring": "#ebb37d",
+    "--sidebar": "#111829",
+    "--sidebar-primary": "#7dcccb",
+    "--sidebar-accent": "#30415c",
+    "--sidebar-border": "#27314c"
+  }
+}

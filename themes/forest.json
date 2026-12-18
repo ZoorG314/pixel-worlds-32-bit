@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "background": {
+    "path": "media/forest.png",
+    "videoPath": "media/forest.mp4",
+    "opacity": 1,
+    "size": "cover",
+    "position": "center"
+  },
+  "tokens": {
+    "--background": "#13131d",
+    "--foreground": "#e7e9f9",
+    "--editor-surface": "#151624",
+    "--card": "#1a1c2d",
+    "--popover": "#1c1e30",
+    "--primary": "#ffbb7d",
+    "--primary-foreground": "#141424",
+    "--secondary": "#2b2d48",
+    "--muted": "#222539",
+    "--muted-foreground": "#abb3cf",
+    "--accent": "#484257",
+    "--accent-foreground": "#f0f0f9",
+    "--border": "#4a4658",
+    "--ring": "#a5bbff",
+    "--sidebar": "#161726",
+    "--sidebar-primary": "#ffbb7d",
+    "--sidebar-accent": "#433e51",
+    "--sidebar-border": "#2c3048"
+  }
+}

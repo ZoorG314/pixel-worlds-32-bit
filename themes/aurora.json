@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "background": {
+    "path": "media/aurora.png",
+    "videoPath": "media/aurora.mp4",
+    "opacity": 0.91,
+    "size": "cover",
+    "position": "center"
+  },
+  "tokens": {
+    "--background": "#0d1521",
+    "--foreground": "#e1ebfd",
+    "--editor-surface": "#101828",
+    "--card": "#151e31",
+    "--popover": "#172034",
+    "--primary": "#7beadb",
+    "--primary-foreground": "#0e1728",
+    "--secondary": "#252f4c",
+    "--muted": "#1c273d",
+    "--muted-foreground": "#a5b5d3",
+    "--accent": "#344965",
+    "--accent-foreground": "#eaf2fd",
+    "--border": "#364d66",
+    "--ring": "#baa7ff",
+    "--sidebar": "#11192a",
+    "--sidebar-primary": "#7beadb",
+    "--sidebar-accent": "#2f455f",
+    "--sidebar-border": "#27324c"
+  }
+}

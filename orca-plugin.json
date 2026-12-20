@@ -1,9 +1,9 @@
 {
   "manifestVersion": 2,
   "id": "pixel-worlds",
-  "name": "Pixel Worlds",
-  "version": "2.3.0",
-  "description": "16 animated pixel art backgrounds for Orca with matching terminal palettes. Explore a rainy Tokyo street, a moonlit bay or a sleeping dragon's lair.",
+  "name": "Pixel Worlds 32-bit",
+  "version": "3.0.0",
+  "description": "Six detailed pixel art themes for Orca with silent loops and matching terminal palettes, from Tokyo Midnight to Sleeping Giants.",
   "engines": {
     "orca": ">=1.4.254"
   },
@@ -12,87 +12,47 @@
     "name": "ZoorG314",
     "url": "https://github.com/ZoorG314"
   },
-  "repository": "https://github.com/ZoorG314/pixel-worlds",
+  "repository": "https://github.com/ZoorG314/pixel-worlds-32-bit",
   "license": "MIT",
   "icon": "catalog/icon.png",
   "cover": {
-    "path": "catalog/cover.png",
-    "alt": "Pixel Worlds. A violet ringed planet against a starry sky. 16 animated themes for Orca."
+    "path": "catalog/cover.jpg",
+    "alt": "Pixel Worlds 32-bit. A dragon asleep on a hoard of gold beside an underground river."
   },
   "screenshots": [
     {
-      "path": "catalog/forest.jpg",
-      "alt": "A campfire and tent under the crescent moon with the terminal palette below.",
-      "caption": "Midnight Forest"
-    },
-    {
-      "path": "catalog/aurora.jpg",
-      "alt": "Northern lights over a cabin on a mountain lake with the terminal palette below.",
-      "caption": "Aurora"
-    },
-    {
-      "path": "catalog/ocean.jpg",
-      "alt": "A sailboat and a lighthouse in a moonlit bay with the terminal palette below.",
-      "caption": "Ocean Dreams"
-    },
-    {
       "path": "catalog/petals.jpg",
-      "alt": "Lanterns and cherry blossoms above a lakeside shrine with the terminal palette below.",
+      "alt": "A lakeside shrine framed by cherry blossoms with the terminal palette below.",
       "caption": "Sakura"
     },
     {
       "path": "catalog/tokyo.jpg",
-      "alt": "Neon shop signs around a rainy Tokyo intersection with the terminal palette below.",
+      "alt": "Neon signs above a rainy Tokyo intersection with the terminal palette below.",
       "caption": "Tokyo Midnight"
     },
     {
+      "path": "catalog/forest.jpg",
+      "alt": "A tent and a campfire under a crescent moon with the terminal palette below.",
+      "caption": "Midnight Forest"
+    },
+    {
+      "path": "catalog/dragon.jpg",
+      "alt": "A dragon asleep on a hoard of gold beside an underground river with the terminal palette below.",
+      "caption": "Ancient Slumber"
+    },
+    {
       "path": "catalog/aquarium.jpg",
-      "alt": "Tropical fish swimming past corals and waving plants with the terminal palette below.",
+      "alt": "Tropical fish among corals and waving plants with the terminal palette below.",
       "caption": "Aquarium"
+    },
+    {
+      "path": "catalog/whales.jpg",
+      "alt": "Sperm whales resting upright in shafts of blue light with the terminal palette below.",
+      "caption": "Sleeping Giants"
     }
   ],
   "contributes": {
     "themes": [
-      {
-        "id": "pixel-orbit-dark",
-        "title": "Pixel Orbit",
-        "path": "themes/dark.json"
-      },
-      {
-        "id": "ufo",
-        "title": "UFOdventure",
-        "path": "themes/ufo.json"
-      },
-      {
-        "id": "hell",
-        "title": "Luciferno",
-        "path": "themes/hell.json"
-      },
-      {
-        "id": "snake",
-        "title": "SnakeIt",
-        "path": "themes/snake.json"
-      },
-      {
-        "id": "swamp",
-        "title": "Swamp",
-        "path": "themes/swamp.json"
-      },
-      {
-        "id": "forest",
-        "title": "Midnight Forest",
-        "path": "themes/forest.json"
-      },
-      {
-        "id": "aurora",
-        "title": "Aurora",
-        "path": "themes/aurora.json"
-      },
-      {
-        "id": "ocean",
-        "title": "Ocean Dreams",
-        "path": "themes/ocean.json"
-      },
       {
         "id": "petals",
         "title": "Sakura",
@@ -104,29 +64,19 @@
         "path": "themes/tokyo.json"
       },
       {
-        "id": "road",
-        "title": "Synthwave",
-        "path": "themes/road.json"
-      },
-      {
-        "id": "swing",
-        "title": "Noon Swing",
-        "path": "themes/swing.json"
-      },
-      {
-        "id": "aquarium",
-        "title": "Aquarium",
-        "path": "themes/aquarium.json"
-      },
-      {
-        "id": "purr",
-        "title": "Catnap",
-        "path": "themes/purr.json"
+        "id": "forest",
+        "title": "Midnight Forest",
+        "path": "themes/forest.json"
       },
       {
         "id": "dragon",
         "title": "Ancient Slumber",
         "path": "themes/dragon.json"
+      },
+      {
+        "id": "aquarium",
+        "title": "Aquarium",
+        "path": "themes/aquarium.json"
       },
       {
         "id": "whales",
@@ -135,46 +85,6 @@
       }
     ],
     "terminalThemes": [
-      {
-        "id": "pixel-orbit-dark",
-        "title": "Pixel Orbit",
-        "path": "themes/terminal.json"
-      },
-      {
-        "id": "ufo",
-        "title": "UFOdventure",
-        "path": "themes/ufo-terminal.json"
-      },
-      {
-        "id": "hell",
-        "title": "Luciferno",
-        "path": "themes/hell-terminal.json"
-      },
-      {
-        "id": "snake",
-        "title": "SnakeIt",
-        "path": "themes/snake-terminal.json"
-      },
-      {
-        "id": "swamp",
-        "title": "Swamp",
-        "path": "themes/swamp-terminal.json"
-      },
-      {
-        "id": "forest",
-        "title": "Midnight Forest",
-        "path": "themes/forest-terminal.json"
-      },
-      {
-        "id": "aurora",
-        "title": "Aurora",
-        "path": "themes/aurora-terminal.json"
-      },
-      {
-        "id": "ocean",
-        "title": "Ocean Dreams",
-        "path": "themes/ocean-terminal.json"
-      },
       {
         "id": "petals",
         "title": "Sakura",
@@ -186,29 +96,19 @@
         "path": "themes/tokyo-terminal.json"
       },
       {
-        "id": "road",
-        "title": "Synthwave",
-        "path": "themes/road-terminal.json"
-      },
-      {
-        "id": "swing",
-        "title": "Noon Swing",
-        "path": "themes/swing-terminal.json"
-      },
-      {
-        "id": "aquarium",
-        "title": "Aquarium",
-        "path": "themes/aquarium-terminal.json"
-      },
-      {
-        "id": "purr",
-        "title": "Catnap",
-        "path": "themes/purr-terminal.json"
+        "id": "forest",
+        "title": "Midnight Forest",
+        "path": "themes/forest-terminal.json"
       },
       {
         "id": "dragon",
         "title": "Ancient Slumber",
         "path": "themes/dragon-terminal.json"
+      },
+      {
+        "id": "aquarium",
+        "title": "Aquarium",
+        "path": "themes/aquarium-terminal.json"
       },
       {
         "id": "whales",

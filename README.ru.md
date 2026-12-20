@@ -1,20 +1,22 @@
-# Pixel Worlds для Orca
+# Pixel Worlds 32-bit для Orca
 
-[English](README.md) · [Видео](#видео) · [Установка](#установка) · [Все 16 сцен](#все-16-сцен) · [MIT](LICENSE)
+[English](README.md) · [Видео](#видео) · [Установка](#установка) · [Галерея](#галерея) · [MIT](LICENSE)
 
-Посмотрите, как идёт дождь в Токио, как парусник пересекает лунную дорожку или как спят кашалоты в глубине океана. Pixel Worlds — это 16 анимированных тем в стиле пиксель-арт для [Orca](https://onorca.dev/). В каждой есть зацикленное видео без звука, статичный фон и палитра терминала.
+![Дракон спит на груде золота у подземной реки](catalog/cover.jpg)
+
+Прогуляйтесь под цветущей сакурой, загляните в дождливый Токио или погрузитесь в океан к спящим кашалотам. **Pixel Worlds 32-bit** — 6 анимированных тёмных тем для [Orca](https://onorca.dev/). В каждой есть зацикленное видео без звука, статичный фон и палитра терминала.
+
+Другие коллекции · [8-bit](https://github.com/ZoorG314/pixel-worlds-8-bit) · [Pseudorealism](https://github.com/ZoorG314/pixel-worlds-pseudorealism)
 
 ## Видео
 
-**От заката до орбиты**<br>
-Sakura → Tokyo Midnight → Synthwave → Pixel Orbit
+**Sakura → Tokyo Midnight → Midnight Forest**
 
-https://github.com/user-attachments/assets/5fa01ddc-023b-4c6d-879c-d59d4e2f2ce2
+https://github.com/user-attachments/assets/d13a717a-fca2-48ff-baf9-3ea67bf0e8d9
 
-**От огня к воде**<br>
-Ancient Slumber → Midnight Forest → Ocean Dreams → Sleeping Giants
+**Ancient Slumber → Aquarium → Sleeping Giants**
 
-https://github.com/user-attachments/assets/a5d25173-2e8e-48b2-a142-351e4441ddc7
+https://github.com/user-attachments/assets/e0ac88f7-39cd-428a-b714-4be7cb75a792
 
 ## Установка
 
@@ -23,55 +25,35 @@ https://github.com/user-attachments/assets/a5d25173-2e8e-48b2-a142-351e4441ddc7
 В терминале с доступной командой `orca` выполните
 
 ```sh
-orca plugin install ZoorG314/pixel-worlds
+orca plugin install ZoorG314/pixel-worlds-32-bit@main
 ```
 
-После появления в каталоге сообщества плагин можно будет найти по имени **Pixel Worlds** и автору **ZoorG314**. Для установки без сети распакуйте ZIP и выберите папку с файлом `orca-plugin.json` в разделе **Настройки → Плагины**.
+Для установки без сети распакуйте ZIP и выберите папку с файлом `orca-plugin.json` в разделе **Настройки → Плагины**.
 
 ## Как включить анимацию
 
-1. В **Настройках → Внешний вид** включите тёмный режим. В списке тёмных тем приложения выберите, например, **Aurora**.
+1. В **Настройках → Внешний вид** включите тёмный режим. В списке тёмных тем приложения выберите, например, **Ancient Slumber**.
 2. Откройте **Терминал → Темы терминала → Дополнительно** и установите **Непрозрачность фона** на **0.6**. Увеличьте значение, если текст трудно читать. При 1 терминал полностью закроет сцену.
 3. По желанию выберите одноимённую палитру терминала. Она меняет цвета текста и курсора. За фон отвечает тема приложения.
 
 Если картинка неподвижна, вернитесь в активное окно Orca и проверьте настройки уменьшения визуальных эффектов в Orca и движения в системе. При желании можно оставить статичный фон.
 
-## Все 16 сцен
+## Галерея
 
-Нажмите на картинку, чтобы открыть соответствующий MP4 на GitHub.
-
-| Pixel Orbit | UFOdventure |
-| :--- | :--- |
-| [![Pixel Orbit](media/orbit.png)](media/orbit.mp4) | [![UFOdventure](media/ufo.png)](media/ufo.mp4) |
-
-| Luciferno | SnakeIt |
-| :--- | :--- |
-| [![Luciferno](media/hell.png)](media/hell.mp4) | [![SnakeIt](media/snake.png)](media/snake.mp4) |
-
-| Swamp | Midnight Forest |
-| :--- | :--- |
-| [![Swamp](media/swamp.png)](media/swamp.mp4) | [![Midnight Forest](media/forest.png)](media/forest.mp4) |
-
-| Aurora | Ocean Dreams |
-| :--- | :--- |
-| [![Aurora](media/aurora.png)](media/aurora.mp4) | [![Ocean Dreams](media/ocean.png)](media/ocean.mp4) |
+Нажмите на картинку, чтобы открыть видео.
 
 | Sakura | Tokyo Midnight |
 | :--- | :--- |
-| [![Sakura](media/petals.png)](media/petals.mp4) | [![Tokyo Midnight](media/tokyo.png)](media/tokyo.mp4) |
+| [![Храм у озера в обрамлении цветущей сакуры](media/petals.png)](media/petals.mp4) | [![Неоновые вывески над перекрёстком в дождливом Токио](media/tokyo.png)](media/tokyo.mp4) |
 
-| Synthwave | Noon Swing |
+| Midnight Forest | Ancient Slumber («Вековой сон») |
 | :--- | :--- |
-| [![Synthwave](media/road.png)](media/road.mp4) | [![Noon Swing](media/swing.png)](media/swing.mp4) |
+| [![Палатка и костёр под молодым месяцем](media/forest.png)](media/forest.mp4) | [![Дракон спит на груде золота у подземной реки](media/dragon.png)](media/dragon.mp4) |
 
-| Aquarium | Catnap |
+| Aquarium | Sleeping Giants («Сон гигантов») |
 | :--- | :--- |
-| [![Aquarium](media/aquarium.png)](media/aquarium.mp4) | [![Catnap](media/purr.png)](media/purr.mp4) |
-
-| Ancient Slumber («Вековой сон») | Sleeping Giants («Сон гигантов») |
-| :--- | :--- |
-| [![Дракон спит на груде золота у подземной реки](media/dragon.png)](media/dragon.mp4) | [![Кашалоты спят вертикально в лучах света на глубине](media/whales.png)](media/whales.mp4) |
+| [![Тропические рыбы среди кораллов и водорослей](media/aquarium.png)](media/aquarium.mp4) | [![Кашалоты спят вертикально в лучах света](media/whales.png)](media/whales.mp4) |
 
 ## Обновление
 
-В разделе **Настройки → Плагины** найдите **Pixel Worlds** и выберите **Обновить**, когда появится новая версия.
+В разделе **Настройки → Плагины** найдите **Pixel Worlds 32-bit** и выберите **Обновить**, когда появится новая версия.

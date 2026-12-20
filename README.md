@@ -1,24 +1,24 @@
-# Pixel Worlds for Orca
+# Pixel Worlds 32-bit for Orca
 
-[Русский](README.ru.md) · [Videos](#videos) · [Install](#install) · [All 16 scenes](#all-16-scenes) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Videos](#videos) · [Install](#install) · [Gallery](#gallery) · [MIT](LICENSE)
 
-![Pixel Worlds — a violet ringed planet in a starry sky](catalog/cover.png)
+![A dragon asleep on a hoard of gold beside an underground river](catalog/cover.jpg)
 
-Watch the rain fall over Tokyo, follow a sailboat across a moonlit bay or drift alongside sleeping whales. Pixel Worlds brings 16 animated pixel art themes to [Orca](https://onorca.dev/). Each includes a silent video loop, a still background and a matching terminal palette.
+Walk past a shrine under falling cherry blossoms, explore Tokyo in the rain or dive alongside sleeping whales. **Pixel Worlds 32-bit** includes 6 animated dark themes for [Orca](https://onorca.dev/). Each comes with a silent loop, a still background and a matching terminal palette.
 
-Посмотрите, как идёт дождь в Токио, как парусник пересекает лунную дорожку или как спят кашалоты в глубине океана. Pixel Worlds — это 16 анимированных тем в стиле пиксель-арт для [Orca](https://onorca.dev/). В каждой есть зацикленное видео без звука, статичный фон и палитра терминала. [Установка и настройка на русском](README.ru.md#установка)
+Прогуляйтесь под цветущей сакурой, загляните в дождливый Токио или погрузитесь в океан к спящим кашалотам. **Pixel Worlds 32-bit** — 6 анимированных тёмных тем для [Orca](https://onorca.dev/). В каждой есть зацикленное видео без звука, статичный фон и палитра терминала. [Установка на русском](README.ru.md#установка)
+
+More Pixel Worlds · [8-bit](https://github.com/ZoorG314/pixel-worlds-8-bit) · [Pseudorealism](https://github.com/ZoorG314/pixel-worlds-pseudorealism)
 
 ## Videos
 
-**From dusk to orbit · От заката до орбиты**<br>
-Sakura → Tokyo Midnight → Synthwave → Pixel Orbit
+**Sakura → Tokyo Midnight → Midnight Forest**
 
-https://github.com/user-attachments/assets/5fa01ddc-023b-4c6d-879c-d59d4e2f2ce2
+https://github.com/user-attachments/assets/d13a717a-fca2-48ff-baf9-3ea67bf0e8d9
 
-**From fire to water · От огня к воде**<br>
-Ancient Slumber → Midnight Forest → Ocean Dreams → Sleeping Giants
+**Ancient Slumber → Aquarium → Sleeping Giants**
 
-https://github.com/user-attachments/assets/a5d25173-2e8e-48b2-a142-351e4441ddc7
+https://github.com/user-attachments/assets/e0ac88f7-39cd-428a-b714-4be7cb75a792
 
 ## Install
 
@@ -27,55 +27,35 @@ https://github.com/user-attachments/assets/a5d25173-2e8e-48b2-a142-351e4441ddc7
 Run this in a terminal with the Orca CLI available.
 
 ```sh
-orca plugin install ZoorG314/pixel-worlds
+orca plugin install ZoorG314/pixel-worlds-32-bit@main
 ```
 
-You can also search for **Pixel Worlds** by **ZoorG314** in Orca’s community plugin catalog once listed. For offline installation, extract the repository ZIP and choose the folder containing `orca-plugin.json` in **Settings → Plugins**.
+For offline installation, extract the repository ZIP and choose the folder containing `orca-plugin.json` in **Settings → Plugins**.
 
 ## Show the animation
 
-1. Open **Settings → Appearance**. Use dark mode and select an **app theme**, such as **Aurora**.
+1. Open **Settings → Appearance**. Use dark mode and select an **app theme**, such as **Ancient Slumber**.
 2. In **Terminal → Terminal themes → Advanced**, set **Background opacity** to **0.6**. Raise it for stronger text contrast. At 1, the terminal hides the scene.
 3. Choose the matching terminal palette if you want its text and cursor colors. The app theme controls the wallpaper.
 
 **Only seeing a still frame?** Focus the Orca window and check **Reduce Visual Effects** and your system’s motion preferences. If you prefer less movement, keep those settings on.
 
-## All 16 scenes
+## Gallery
 
-Select a preview to open its silent MP4 loop on GitHub.
-
-| Pixel Orbit | UFOdventure |
-| :--- | :--- |
-| [![Pixel Orbit](media/orbit.png)](media/orbit.mp4) | [![UFOdventure](media/ufo.png)](media/ufo.mp4) |
-
-| Luciferno | SnakeIt |
-| :--- | :--- |
-| [![Luciferno](media/hell.png)](media/hell.mp4) | [![SnakeIt](media/snake.png)](media/snake.mp4) |
-
-| Swamp | Midnight Forest |
-| :--- | :--- |
-| [![Swamp](media/swamp.png)](media/swamp.mp4) | [![Midnight Forest](media/forest.png)](media/forest.mp4) |
-
-| Aurora | Ocean Dreams |
-| :--- | :--- |
-| [![Aurora](media/aurora.png)](media/aurora.mp4) | [![Ocean Dreams](media/ocean.png)](media/ocean.mp4) |
+Select a scene to watch its full loop.
 
 | Sakura | Tokyo Midnight |
 | :--- | :--- |
-| [![Sakura](media/petals.png)](media/petals.mp4) | [![Tokyo Midnight](media/tokyo.png)](media/tokyo.mp4) |
+| [![A lakeside shrine framed by cherry blossoms](media/petals.png)](media/petals.mp4) | [![Neon signs above a rainy Tokyo intersection](media/tokyo.png)](media/tokyo.mp4) |
 
-| Synthwave | Noon Swing |
+| Midnight Forest | Ancient Slumber |
 | :--- | :--- |
-| [![Synthwave](media/road.png)](media/road.mp4) | [![Noon Swing](media/swing.png)](media/swing.mp4) |
+| [![A tent and a campfire under a crescent moon](media/forest.png)](media/forest.mp4) | [![A dragon asleep on a hoard of gold beside an underground river](media/dragon.png)](media/dragon.mp4) |
 
-| Aquarium | Catnap |
+| Aquarium | Sleeping Giants |
 | :--- | :--- |
-| [![Aquarium](media/aquarium.png)](media/aquarium.mp4) | [![Catnap](media/purr.png)](media/purr.mp4) |
-
-| Ancient Slumber | Sleeping Giants |
-| :--- | :--- |
-| [![Ancient Slumber — a dragon asleep on a hoard of gold beside an underground river](media/dragon.png)](media/dragon.mp4) | [![Sleeping Giants — sperm whales resting upright in shafts of blue light](media/whales.png)](media/whales.mp4) |
+| [![Tropical fish among corals and waving plants](media/aquarium.png)](media/aquarium.mp4) | [![Sperm whales resting upright in shafts of blue light](media/whales.png)](media/whales.mp4) |
 
 ## Update
 
-Open **Settings → Plugins**, find **Pixel Worlds** and choose **Update** when a new version is available.
+Open **Settings → Plugins**, find **Pixel Worlds 32-bit** and choose **Update** when a new version is available.

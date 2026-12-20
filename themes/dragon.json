@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "background": {
+    "path": "media/dragon.png",
+    "videoPath": "media/dragon.mp4",
+    "opacity": 1,
+    "size": "cover",
+    "position": "center"
+  },
+  "tokens": {
+    "--background": "#19181b",
+    "--foreground": "#f2e8d8",
+    "--editor-surface": "#1b1a1d",
+    "--card": "#222023",
+    "--popover": "#222023",
+    "--primary": "#eec184",
+    "--primary-foreground": "#171619",
+    "--secondary": "#323031",
+    "--muted": "#282628",
+    "--muted-foreground": "#aea79d",
+    "--accent": "#4a3d30",
+    "--accent-foreground": "#f2e8d8",
+    "--border": "#484544",
+    "--ring": "#9dc9d3",
+    "--sidebar": "#18171a",
+    "--sidebar-primary": "#eec184",
+    "--sidebar-accent": "#382f27",
+    "--sidebar-border": "#2d2b2d"
+  }
+}

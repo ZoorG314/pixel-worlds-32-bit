@@ -1,14 +1,28 @@
 # Pixel Worlds for Orca
 
-[Русский](README.ru.md) · [Install](#install) · [All 14 scenes](#all-14-scenes) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Videos](#videos) · [Install](#install) · [All 16 scenes](#all-16-scenes) · [MIT](LICENSE)
 
 ![Pixel Worlds — a violet ringed planet in a starry sky](catalog/cover.png)
 
-Watch a sailboat cross a moonlit bay, wait for a meteor over a violet planet, or let a kitten sleep beside your terminal. Pixel Worlds brings 14 animated dark themes to [Orca](https://onorca.dev/). Each scene has a silent video loop, a still background and a matching terminal palette.
+Watch the rain fall over Tokyo, follow a sailboat across a moonlit bay or drift alongside sleeping whales. Pixel Worlds brings 16 animated pixel art themes to [Orca](https://onorca.dev/). Each includes a silent video loop, a still background and a matching terminal palette.
 
-**Orca 1.4.254 or later.** All media ships with the plugin. It runs no code and requests no permissions.
+Посмотрите, как идёт дождь в Токио, как парусник пересекает лунную дорожку или как спят кашалоты в глубине океана. Pixel Worlds — это 16 анимированных тем в стиле пиксель-арт для [Orca](https://onorca.dev/). В каждой есть зацикленное видео без звука, статичный фон и палитра терминала. [Установка и настройка на русском](README.ru.md#установка)
+
+## Videos
+
+**From dusk to orbit · От заката до орбиты**<br>
+Sakura → Tokyo Midnight → Synthwave → Pixel Orbit
+
+https://github.com/user-attachments/assets/5fa01ddc-023b-4c6d-879c-d59d4e2f2ce2
+
+**From fire to water · От огня к воде**<br>
+Ancient Slumber → Midnight Forest → Ocean Dreams → Sleeping Giants
+
+https://github.com/user-attachments/assets/a5d25173-2e8e-48b2-a142-351e4441ddc7
 
 ## Install
+
+**Orca 1.4.254 or later.** All theme assets ship with the plugin. It runs no code and requests no permissions.
 
 Run this in a terminal with the Orca CLI available.
 
@@ -26,7 +40,7 @@ You can also search for **Pixel Worlds** by **ZoorG314** in Orca’s community p
 
 **Only seeing a still frame?** Focus the Orca window and check **Reduce Visual Effects** and your system’s motion preferences. If you prefer less movement, keep those settings on.
 
-## All 14 scenes
+## All 16 scenes
 
 Select a preview to open its silent MP4 loop on GitHub.
 
@@ -57,6 +71,10 @@ Select a preview to open its silent MP4 loop on GitHub.
 | Aquarium | Catnap |
 | :--- | :--- |
 | [![Aquarium](media/aquarium.png)](media/aquarium.mp4) | [![Catnap](media/purr.png)](media/purr.mp4) |
+
+| Ancient Slumber | Sleeping Giants |
+| :--- | :--- |
+| [![Ancient Slumber — a dragon asleep on a hoard of gold beside an underground river](media/dragon.png)](media/dragon.mp4) | [![Sleeping Giants — sperm whales resting upright in shafts of blue light](media/whales.png)](media/whales.mp4) |
 
 ## Update
 

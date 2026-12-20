@@ -3,7 +3,7 @@
   "id": "pixel-worlds",
   "name": "Pixel Worlds",
   "version": "2.3.0",
-  "description": "14 animated pixel art backgrounds for Orca with matching terminal palettes. Explore a rainy Tokyo street, a moonlit bay or a quiet campsite.",
+  "description": "16 animated pixel art backgrounds for Orca with matching terminal palettes. Explore a rainy Tokyo street, a moonlit bay or a sleeping dragon's lair.",
   "engines": {
     "orca": ">=1.4.254"
   },
@@ -17,7 +17,7 @@
   "icon": "catalog/icon.png",
   "cover": {
     "path": "catalog/cover.png",
-    "alt": "Pixel Worlds. A violet ringed planet against a starry sky. 14 animated themes for Orca."
+    "alt": "Pixel Worlds. A violet ringed planet against a starry sky. 16 animated themes for Orca."
   },
   "screenshots": [
     {
@@ -122,6 +122,16 @@
         "id": "purr",
         "title": "Catnap",
         "path": "themes/purr.json"
+      },
+      {
+        "id": "dragon",
+        "title": "Ancient Slumber",
+        "path": "themes/dragon.json"
+      },
+      {
+        "id": "whales",
+        "title": "Sleeping Giants",
+        "path": "themes/whales.json"
       }
     ],
     "terminalThemes": [
@@ -194,6 +204,16 @@
         "id": "purr",
         "title": "Catnap",
         "path": "themes/purr-terminal.json"
+      },
+      {
+        "id": "dragon",
+        "title": "Ancient Slumber",
+        "path": "themes/dragon-terminal.json"
+      },
+      {
+        "id": "whales",
+        "title": "Sleeping Giants",
+        "path": "themes/whales-terminal.json"
       }
     ]
   }

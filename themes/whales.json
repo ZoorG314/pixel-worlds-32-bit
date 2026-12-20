@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "background": {
+    "path": "media/whales.png",
+    "videoPath": "media/whales.mp4",
+    "opacity": 1,
+    "size": "cover",
+    "position": "center"
+  },
+  "tokens": {
+    "--background": "#0d172b",
+    "--foreground": "#ddefff",
+    "--editor-surface": "#0f192d",
+    "--card": "#152034",
+    "--popover": "#152034",
+    "--primary": "#9ee5ff",
+    "--primary-foreground": "#0b1529",
+    "--secondary": "#253043",
+    "--muted": "#1b2639",
+    "--muted-foreground": "#9cacbd",
+    "--accent": "#2c465b",
+    "--accent-foreground": "#ddefff",
+    "--border": "#3a4659",
+    "--ring": "#85baff",
+    "--sidebar": "#0c162a",
+    "--sidebar-primary": "#9ee5ff",
+    "--sidebar-accent": "#20354a",
+    "--sidebar-border": "#202b3f"
+  }
+}

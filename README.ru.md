@@ -1,10 +1,24 @@
 # Pixel Worlds для Orca
 
-[English](README.md) · [MIT](LICENSE)
+[English](README.md) · [Видео](#видео) · [Установка](#установка) · [Все 16 сцен](#все-16-сцен) · [MIT](LICENSE)
 
-14 тёмных тем для [Orca](https://onorca.dev/) версии 1.4.254 и новее. У каждой есть зацикленное видео без звука, статичный фон и палитра терминала. Все файлы входят в плагин. Он не запускает код и не запрашивает разрешений.
+Посмотрите, как идёт дождь в Токио, как парусник пересекает лунную дорожку или как спят кашалоты в глубине океана. Pixel Worlds — это 16 анимированных тем в стиле пиксель-арт для [Orca](https://onorca.dev/). В каждой есть зацикленное видео без звука, статичный фон и палитра терминала.
+
+## Видео
+
+**От заката до орбиты**<br>
+Sakura → Tokyo Midnight → Synthwave → Pixel Orbit
+
+https://github.com/user-attachments/assets/5fa01ddc-023b-4c6d-879c-d59d4e2f2ce2
+
+**От огня к воде**<br>
+Ancient Slumber → Midnight Forest → Ocean Dreams → Sleeping Giants
+
+https://github.com/user-attachments/assets/a5d25173-2e8e-48b2-a142-351e4441ddc7
 
 ## Установка
+
+Для работы нужна **Orca 1.4.254 или новее**. Все файлы тем входят в плагин. Он не запускает код и не запрашивает разрешений.
 
 В терминале с доступной командой `orca` выполните
 
@@ -22,7 +36,7 @@ orca plugin install ZoorG314/pixel-worlds
 
 Если картинка неподвижна, вернитесь в активное окно Orca и проверьте настройки уменьшения визуальных эффектов в Orca и движения в системе. При желании можно оставить статичный фон.
 
-## Все 14 сцен
+## Все 16 сцен
 
 Нажмите на картинку, чтобы открыть соответствующий MP4 на GitHub.
 
@@ -53,6 +67,10 @@ orca plugin install ZoorG314/pixel-worlds
 | Aquarium | Catnap |
 | :--- | :--- |
 | [![Aquarium](media/aquarium.png)](media/aquarium.mp4) | [![Catnap](media/purr.png)](media/purr.mp4) |
+
+| Ancient Slumber («Вековой сон») | Sleeping Giants («Сон гигантов») |
+| :--- | :--- |
+| [![Дракон спит на груде золота у подземной реки](media/dragon.png)](media/dragon.mp4) | [![Кашалоты спят вертикально в лучах света на глубине](media/whales.png)](media/whales.mp4) |
 
 ## Обновление
 
